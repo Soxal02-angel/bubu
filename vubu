@@ -1,0 +1,9 @@
+my-project/
+├─ .gitignore
+├─ LICENSE
+├─ README.md
+├─ CONTRIBUTING.md
+├─ src/
+│  └─ main.py
+└─ tests/
+   └─ test_main.py
